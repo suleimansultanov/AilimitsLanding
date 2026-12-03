@@ -3,7 +3,7 @@
 
 export const profile = {
   name: "Suleiman Sultanov",
-  title: "AI Engineer · Senior Python Backend Developer",
+  title: "AI Engineer & Senior Fullstack Developer",
   location: "Pegnitz (Nuremberg area), Germany",
   workStatus: "Authorized to work in Germany",
   email: "suleimansultanov@gmail.com",
@@ -17,7 +17,7 @@ export const profile = {
 };
 
 export const summary =
-  "AI Engineer and senior Python backend developer with 8+ years of experience shipping production systems end to end: data model, APIs, cloud infrastructure and LLM features. In 2026 I built a RAG knowledge base with AI agents, an AI proposal generator and AI sales reporting for a real-estate marketing agency, and led the technical side of a licensed brokerage platform.";
+  "AI Engineer and senior fullstack developer with 8+ years of experience shipping production systems end to end: data model, APIs, cloud infrastructure and LLM features. In 2026 I built a RAG knowledge base with AI agents, an AI proposal generator and AI sales reporting for a real-estate marketing agency, and led the technical side of a licensed brokerage platform.";
 
 export const lookingFor =
   "A full-time AI/ML or backend role anywhere in Germany: remote, hybrid or on-site, open to relocation. English as the working language.";
@@ -191,7 +191,7 @@ export const certifications = [
 
 export const languages = [
   { name: "English", level: "Fluent" },
-  { name: "German", level: "A2, actively learning" },
+  { name: "German", level: "Business Professional" },
   { name: "Russian", level: "Native" },
   { name: "Kyrgyz", level: "Native" },
 ];

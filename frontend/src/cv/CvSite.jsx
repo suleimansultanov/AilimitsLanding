@@ -26,7 +26,7 @@ import {
 } from "./data";
 
 const TABS = [
-  { to: "/", label: "About", title: "AI Engineer & Senior Python Backend Developer" },
+  { to: "/", label: "About", title: "AI Engineer & Senior Fullstack Developer" },
   { to: "/experience", label: "Experience", title: "Experience" },
   { to: "/projects", label: "Projects", title: "Projects" },
   { to: "/education", label: "Education", title: "Education" },
@@ -141,7 +141,7 @@ const About = () => (
         </span>
       </div>
       <h2 className="mt-5 font-cvheading text-3xl font-bold leading-tight text-slate-900 sm:text-4xl">
-        AI Engineer &amp; Senior Python Backend Developer
+        AI Engineer &amp; Senior Fullstack Developer
       </h2>
       <p className="mt-4 text-base leading-relaxed text-slate-600 sm:text-lg">{summary}</p>
       <p className="mt-3 text-base leading-relaxed text-slate-600">
