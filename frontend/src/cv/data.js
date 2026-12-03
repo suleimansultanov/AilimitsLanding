@@ -1,5 +1,4 @@
 // CV content. Source of truth: Job-search/cv/cv.md — keep both in sync.
-// Never name the client: always "a real-estate marketing agency".
 
 export const profile = {
   name: "Suleiman Sultanov",
@@ -17,7 +16,7 @@ export const profile = {
 };
 
 export const summary =
-  "AI Engineer and senior fullstack developer with 8+ years of experience shipping production systems end to end: data model, APIs, cloud infrastructure and LLM features. In 2026 I built a RAG knowledge base with AI agents, an AI proposal generator and AI sales reporting for a real-estate marketing agency, and led the technical side of a licensed brokerage platform.";
+  "AI Engineer and senior fullstack developer with 8+ years of experience shipping production systems end to end: data model, APIs, cloud infrastructure and LLM features. Since June 2026 I have built a RAG knowledge base with AI agents, an AI proposal generator and AI sales reporting at Lead Estate Agency, and led the technical side of a licensed brokerage platform.";
 
 export const lookingFor =
   "A full-time AI/ML or backend role anywhere in Germany: remote, hybrid or on-site, open to relocation. English as the working language.";
@@ -39,21 +38,33 @@ export const focus = [
 
 export const experience = [
   {
+    role: "Software Engineer / AI Engineer",
+    org: "Lead Estate Agency",
+    place: "Remote",
+    dates: "Jun 2026 – present",
+    bullets: [
+      "Built four AI products end to end: a RAG knowledge base with AI agents, an AI proposal generator, AI sales reporting and a property-portal monitoring agent (see Projects).",
+      "Stack: TypeScript (Next.js, React), SQL on PostgreSQL with pgvector, Claude and OpenAI APIs, Inngest background jobs.",
+      "Split the products into microservices and integrated Google Drive, Notion, Gmail, Slack, Fathom and Canva; implemented OAuth 2.0 (PKCE) and role-based access.",
+      "Containerised services with Docker and shipped them through CI/CD pipelines.",
+    ],
+    tags: ["TypeScript", "Next.js", "PostgreSQL", "RAG", "AI agents", "Microservices", "OAuth 2.0", "Docker", "CI/CD"],
+  },
+  {
     role: "Software / Machine Learning Engineer",
     org: "Unit AI",
     place: "Remote",
     dates: "Apr 2024 – present",
     bullets: [
-      "In 2026, built four AI products for a real-estate marketing agency client: a RAG knowledge base with AI agents, an AI proposal generator, AI sales reporting and a property-portal monitoring agent (see Projects).",
       "Built LLM evals for RAG and AI-agent features to measure and track answer quality.",
       "Built MCP (Model Context Protocol) integrations that give AI agents access to tools and data.",
       "Integrated OpenAI and Gemini LLM APIs for automated test-case generation and log analysis, cutting bug-triage time.",
-      "Built a distributed task-processing system with Celery and RabbitMQ for concurrent test execution and large-scale data processing.",
-      "Architected and ran cloud infrastructure on AWS and GCP: EC2, load balancers, PostgreSQL replication for high availability; deployed services with Docker and Kubernetes.",
+      "Built Python microservices and a distributed task-processing system with Celery and RabbitMQ for concurrent test execution and large-scale data processing.",
+      "Architected and ran cloud infrastructure on AWS and GCP: EC2, load balancers, PostgreSQL replication for high availability; deployed services with Docker and Kubernetes through CI/CD pipelines (Jenkins, GitHub Actions).",
       "Built n8n business automations, including social-media auto-posting and invoice-collection pipelines.",
       "Developed UI test suites for React and Vue.js apps and automated Android performance monitoring via ADB.",
     ],
-    tags: ["Python", "LLM APIs", "RAG", "MCP", "LLM evals", "Celery", "RabbitMQ", "AWS", "GCP", "Kubernetes", "n8n"],
+    tags: ["Python", "LLM APIs", "MCP", "LLM evals", "Celery", "RabbitMQ", "AWS", "GCP", "Kubernetes", "n8n"],
   },
   {
     role: "Full-Stack Developer",
@@ -110,7 +121,7 @@ export const projectGroups = [
     ],
   },
   {
-    title: "Client work for a real-estate marketing agency (2026)",
+    title: "Lead Estate Agency (2026)",
     projects: [
       {
         name: "AI Brain",
@@ -160,6 +171,14 @@ export const projectGroups = [
         text: "Built the backend, API and a RAG-based legal assistant that answers with citations.",
         tags: ["RAG", "Citations", "Backend", "API"],
         link: { label: "lawmindedai.com", href: "https://lawmindedai.com" },
+      },
+      {
+        name: "Bookinglane",
+        tagline: "Chauffeur and travel booking platform (USA)",
+        meta: "Full-Stack Developer, team lead · Aug 2020 – Apr 2022",
+        text: "Premium chauffeur and travel booking in major US cities: airport transfers, corporate travel, van and charter-bus rides, with rider mobile apps. Led the remote team; built the taxi reservation platform, driver app and manager dashboard, deployed on AWS with Stripe and PayPal payments, plus native iOS apps for drivers and managers.",
+        tags: ["Python", "Django", "React", "ASP.NET Core", "AWS", "Stripe", "PayPal", "Swift"],
+        link: { label: "bookinglane.com", href: "https://bookinglane.com" },
       },
     ],
   },
