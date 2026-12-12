@@ -11,8 +11,8 @@ module.exports = {
         sans: ['IBM Plex Sans', 'system-ui', 'sans-serif'],
         heading: ['Chivo', 'system-ui', 'sans-serif'],
         mono: ['IBM Plex Mono', 'monospace'],
-        cvsans: ['Inter', 'system-ui', 'sans-serif'],
-        cvheading: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
+        cvsans: ['"Instrument Sans"', 'system-ui', 'sans-serif'],
+        cvheading: ['"Bricolage Grotesque"', '"Instrument Sans"', 'system-ui', 'sans-serif'],
         cvmono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
       },
       borderRadius: {
@@ -21,6 +21,19 @@ module.exports = {
         sm: 'calc(var(--radius) - 4px)'
       },
       colors: {
+        cv: {
+          bg: 'var(--cv-bg)',
+          surface: 'var(--cv-surface)',
+          raised: 'var(--cv-raised)',
+          ink: 'var(--cv-ink)',
+          muted: 'var(--cv-muted)',
+          line: 'var(--cv-line)',
+          accent: 'var(--cv-accent)',
+          soft: 'var(--cv-soft)',
+          onaccent: 'var(--cv-onaccent)',
+          mark: 'var(--cv-mark)',
+          ok: 'var(--cv-ok)'
+        },
         background: 'hsl(var(--background))',
         foreground: 'hsl(var(--foreground))',
         card: {

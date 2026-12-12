@@ -34,7 +34,7 @@
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link
-            href="https://fonts.googleapis.com/css2?family=Chivo:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+            href="https://fonts.googleapis.com/css2?family=Chivo:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:wght@400..700&family=JetBrains+Mono:wght@400;500&display=swap"
             rel="stylesheet"
         />
         <!-- Single Page Apps for GitHub Pages — decode the path produced by 404.html -->
@@ -55,6 +55,21 @@
                     );
                 }
             })(window.location);
+        </script>
+        <!-- CV pages: set the colour theme before first paint (the AILIMITS landing keeps its own) -->
+        <script>
+            (function () {
+                try {
+                    if (location.pathname.indexOf("/projects/ailimits") === 0) return;
+                    var t = localStorage.getItem("cv-theme");
+                    if (t !== "dark" && t !== "light") {
+                        t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+                    }
+                    var h = document.documentElement;
+                    h.classList.add("cv-theme");
+                    h.setAttribute("data-cv-theme", t);
+                } catch (e) {}
+            })();
         </script>
         <script>window.addEventListener("error",function(e){if(e.error instanceof DOMException&&e.error.name==="DataCloneError"&&e.message&&e.message.includes("PerformanceServerTiming")){e.stopImmediatePropagation();e.preventDefault()}},true);</script>
     </head>
