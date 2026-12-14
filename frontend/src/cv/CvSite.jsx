@@ -907,13 +907,6 @@ const Contact = () => {
               </button>
             </li>
             <li>
-              <a href={`mailto:${profile.founderEmail}`} className={row}>
-                <Mail className="h-4 w-4 shrink-0 text-cv-accent" aria-hidden="true" />
-                <span className="min-w-0 truncate">{profile.founderEmail}</span>
-                <span className="font-cvmono text-[11px] text-cv-muted">AILIMITS</span>
-              </a>
-            </li>
-            <li>
               <a href={profile.phoneHref} className={row}>
                 <Phone className="h-4 w-4 shrink-0 text-cv-accent" aria-hidden="true" />
                 {profile.phone}

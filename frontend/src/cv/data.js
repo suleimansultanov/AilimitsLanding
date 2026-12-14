@@ -6,7 +6,6 @@ export const profile = {
   location: "Pegnitz (Nuremberg area), Germany",
   workStatus: "Authorized to work in Germany",
   email: "suleimansultanov@gmail.com",
-  founderEmail: "founder@suleimansultanov.com", // AILIMITS
   phone: "+49 151 41545791",
   phoneHref: "tel:+4915141545791",
   linkedin: "https://www.linkedin.com/in/suleiman-sultanov-292247202",
@@ -106,21 +105,6 @@ export const experience = [
 
 export const projectGroups = [
   {
-    title: "Own products",
-    projects: [
-      {
-        name: "AILIMITS",
-        tagline: "Verification layer for AI agents",
-        meta: "Founder · Mar 2026 – present",
-        text: "Verification and audit layer that checks every action of an AI agent before it commits, for finance and back-office automation.",
-        tags: ["AI agents", "Verification", "Audit trail"],
-        link: { label: "Project page", to: "/projects/ailimits" },
-        contact: "founder@suleimansultanov.com",
-        featured: true,
-      },
-    ],
-  },
-  {
     title: "Lead Estate Agency (2026)",
     projects: [
       {
@@ -165,7 +149,7 @@ export const projectGroups = [
         name: "Zaman Invest",
         tagline: "Digital brokerage platform",
         meta: "AI Engineer · Jun 2026 – Dec 2026",
-        text: "Owned architecture and delivery for a licensed securities broker in Kyrgyzstan: public site with market quotes, client app (PWA) with online account opening and digital identity verification, and an internal back-office dashboard.",
+        text: "Developed the full platform for a licensed securities broker in Kyrgyzstan: architecture, public site with market quotes, client app (PWA) with online account opening and digital identity verification, and an internal back-office dashboard.",
         tags: ["Architecture", "PWA", "Identity verification", "Back office"],
         link: { label: "zamaninvest.kg", href: "https://zamaninvest.kg" },
       },
