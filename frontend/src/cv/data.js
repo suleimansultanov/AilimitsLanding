@@ -50,7 +50,7 @@ export const experience = [
     tags: ["TypeScript", "Next.js", "PostgreSQL", "RAG", "AI agents", "Microservices", "OAuth 2.0", "Docker", "CI/CD"],
   },
   {
-    role: "Software / Machine Learning Engineer",
+    role: "Software / AI Engineer",
     org: "Unit AI",
     place: "Remote",
     dates: "Apr 2024 – Jun 2026",
