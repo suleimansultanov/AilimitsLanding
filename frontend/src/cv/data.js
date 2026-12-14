@@ -164,7 +164,7 @@ export const projectGroups = [
       {
         name: "Zaman Invest",
         tagline: "Digital brokerage platform",
-        meta: "Technical Director · Jun 2026 – Dec 2026",
+        meta: "AI Engineer · Jun 2026 – Dec 2026",
         text: "Owned architecture and delivery for a licensed securities broker in Kyrgyzstan: public site with market quotes, client app (PWA) with online account opening and digital identity verification, and an internal back-office dashboard.",
         tags: ["Architecture", "PWA", "Identity verification", "Back office"],
         link: { label: "zamaninvest.kg", href: "https://zamaninvest.kg" },
