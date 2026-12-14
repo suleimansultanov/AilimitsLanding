@@ -16,7 +16,7 @@ export const profile = {
 };
 
 export const summary =
-  "AI Engineer and senior fullstack developer with 8+ years of experience shipping production systems end to end: data model, APIs, cloud infrastructure and LLM features. Since June 2026 I have built a RAG knowledge base with AI agents, an AI proposal generator and AI sales reporting at Lead Estate Agency, and led the technical side of a licensed brokerage platform.";
+  "AI Engineer and senior fullstack developer with 8+ years of experience shipping production systems end to end: data model, APIs, cloud infrastructure and LLM features. Since June 2026 I have built a RAG knowledge base with AI agents, an AI proposal generator and a property-portal monitoring agent at Lead Estate Agency, and led the technical side of a licensed brokerage platform.";
 
 export const lookingFor =
   "A full-time AI/ML or backend role anywhere in Germany: remote, hybrid or on-site, open to relocation. English as the working language.";
@@ -43,7 +43,7 @@ export const experience = [
     place: "Remote",
     dates: "Jun 2026 – present",
     bullets: [
-      "Built four AI products end to end: a RAG knowledge base with AI agents, an AI proposal generator, AI sales reporting and a property-portal monitoring agent (see Projects).",
+      "Built four AI products end to end, including a RAG knowledge base with AI agents, an AI proposal generator and a property-portal monitoring agent (see Projects).",
       "Stack: TypeScript (Next.js, React), SQL on PostgreSQL with pgvector, Claude and OpenAI APIs, Inngest background jobs.",
       "Split the products into microservices and integrated Google Drive, Notion, Gmail, Slack, Fathom and Canva; implemented OAuth 2.0 (PKCE) and role-based access.",
       "Containerised services with Docker and shipped them through CI/CD pipelines.",
@@ -54,7 +54,7 @@ export const experience = [
     role: "Software / Machine Learning Engineer",
     org: "Unit AI",
     place: "Remote",
-    dates: "Apr 2024 – present",
+    dates: "Apr 2024 – Jun 2026",
     bullets: [
       "Built LLM evals for RAG and AI-agent features to measure and track answer quality.",
       "Built MCP (Model Context Protocol) integrations that give AI agents access to tools and data.",
@@ -138,13 +138,6 @@ export const projectGroups = [
         tags: ["Fathom API", "Canva Connect API", "OAuth 2.0 PKCE", "LLM"],
       },
       {
-        name: "AI sales-performance reporting",
-        tagline: "Weekly call reports in n8n",
-        meta: "2026",
-        text: "n8n workflows that build weekly call reports for inbound and outbound sales teams with AI analysis, store them in the knowledge base and email them to management.",
-        tags: ["n8n", "LLM analysis", "Automation"],
-      },
-      {
         name: "Property-portal monitoring agent",
         tagline: "Listings collector with dashboard",
         meta: "2026",
@@ -154,12 +147,24 @@ export const projectGroups = [
     ],
   },
   {
+    title: "Unit AI (2024)",
+    projects: [
+      {
+        name: "AI sales-performance reporting",
+        tagline: "Weekly call reports in n8n",
+        meta: "2024",
+        text: "n8n workflows that build weekly call reports for inbound and outbound sales teams with AI analysis, store them in the knowledge base and email them to management.",
+        tags: ["n8n", "LLM analysis", "Automation"],
+      },
+    ],
+  },
+  {
     title: "Other projects",
     projects: [
       {
         name: "Zaman Invest",
         tagline: "Digital brokerage platform",
-        meta: "Technical Director · Jun 2026 – present",
+        meta: "Technical Director · Jun 2026 – Dec 2026",
         text: "Owned architecture and delivery for a licensed securities broker in Kyrgyzstan: public site with market quotes, client app (PWA) with online account opening and digital identity verification, and an internal back-office dashboard.",
         tags: ["Architecture", "PWA", "Identity verification", "Back office"],
         link: { label: "zamaninvest.kg", href: "https://zamaninvest.kg" },
